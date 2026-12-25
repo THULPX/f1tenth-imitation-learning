@@ -1,0 +1,13 @@
+method,train_seed,device,wall_seconds,expert_labels,rounds,optimizer_updates,repeat,eval_seed
+balanced_dagger,0,cpu,35.505,6000,5,3250,4,7326
+balanced_dagger,1,cpu,35.577,6000,5,3250,4,7326
+balanced_dagger,2,cpu,35.659,6000,5,3250,4,7326
+bc,0,cpu,29.644,6000,5,3250,4,7326
+bc,1,cpu,30.139,6000,5,3250,4,7326
+bc,2,cpu,29.932,6000,5,3250,4,7326
+dagger,0,cpu,33.196,6000,5,3250,4,7326
+dagger,1,cpu,32.889,6000,5,3250,4,7326
+dagger,2,cpu,33.506,6000,5,3250,4,7326
+route_dagger,0,cpu,22.417,6000,5,3250,4,7326
+route_dagger,1,cpu,22.397,6000,5,3250,4,7326
+route_dagger,2,cpu,22.394,6000,5,3250,4,7326
